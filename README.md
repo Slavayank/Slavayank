@@ -8,7 +8,7 @@ I’m a product designer building desktop apps, MCP integrations, and automation
 
 ### HDnavigator MCP
 
-[![Collage of a geometric bodygraph and gold connecting lines](hdnavigator-mcp.webp)](https://github.com/Slavayank/hdnavigator-mcp)
+[![Human Design bodygraph on a gray and gold collage](hdnavigator-mcp.webp)](https://github.com/Slavayank/hdnavigator-mcp)
 
 Connects AI assistants to HDnavigator to generate and explore Human Design charts.
 
