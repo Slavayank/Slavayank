@@ -1,16 +1,23 @@
-## Hi there 👋
+![Slava Yank — architectural collage in gray and gold](slava-yank.webp)
 
-<!--
-**Slavayank/Slavayank** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a product designer building desktop apps, MCP integrations, and automations.
 
-Here are some ideas to get you started:
+[Design portfolio](https://slavayank.com/en/) · [LinkedIn](https://www.linkedin.com/in/slavayank/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### HDnavigator MCP
+
+[![Collage of a geometric bodygraph and gold connecting lines](hdnavigator-mcp.webp)](https://github.com/Slavayank/hdnavigator-mcp)
+
+Connects AI assistants to HDnavigator to generate and explore Human Design charts.
+
+[Repository](https://github.com/Slavayank/hdnavigator-mcp) · [Setup guide](https://hdnavigator.ru/en/profile/api-mcp)
+
+### Peplos
+
+[![Collage of a vault dial and a key with gold accents](peplos.webp)](https://github.com/Slavayank/Peplos)
+
+A portable KeePass database manager for Windows, built in Rust.
+
+[Repository](https://github.com/Slavayank/Peplos) · [Download for Windows](https://github.com/Slavayank/Peplos/releases/latest)
